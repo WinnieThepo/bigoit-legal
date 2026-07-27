@@ -60,7 +60,7 @@
             </div>
             <div class="summary-item">
               <strong>Network only when needed</strong>
-              <span>Model downloads, SDK updates and diagnostics, App Store services, and legal pages.</span>
+              <span>Model downloads, SDK updates, optional crash diagnostics, App Store services, and legal pages.</span>
             </div>
           </div>
         </section>
@@ -157,6 +157,10 @@
                     <th>Preferences</th>
                     <td>Interface language, theme, text size, speech rate, haptics, home layout, selected app icon, installed-model state, and tutorial completion are stored locally.</td>
                   </tr>
+                  <tr>
+                    <th>Optional crash diagnostics</th>
+                    <td>Crash reporting is off by default. If you explicitly enable it in Settings, Firebase Crashlytics may receive crash stack traces, app version and build, device model, operating-system version, diagnostic events, and installation or session identifiers needed to group and investigate failures.</td>
+                  </tr>
                 </tbody>
               </table>
               <p class="notice">
@@ -207,6 +211,35 @@
                 and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
               </p>
 
+              <h3>Firebase Crashlytics (optional)</h3>
+              <p>
+                Lumen includes Firebase Crashlytics to help the developer find
+                crashes and serious software errors. Collection is disabled by
+                default and starts only if you explicitly allow crash
+                diagnostics in Lumen Settings. Reports can include a crash
+                stack trace, app version and build, device model,
+                operating-system version, diagnostic events, and
+                installation- or session-level identifiers used by Firebase to
+                group related failures. Reports may be processed by Google on
+                the developer’s behalf and may trigger an email alert to the
+                developer.
+              </p>
+              <p>
+                Lumen does not deliberately attach your photos, camera frames,
+                recognized text, handwriting, translations, AI prompts,
+                responses, chat history, or contact details to Crashlytics
+                reports. You can turn diagnostics off at any time. Lumen asks
+                Crashlytics to delete reports that are still unsent when you
+                turn it off; reports already transmitted remain subject to
+                Google’s retention and deletion practices.
+              </p>
+              <p>
+                Crashlytics is not used for advertising or behavioral
+                analytics. See
+                <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a>
+                and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+              </p>
+
               <h3>Hugging Face and optional AI model publishers</h3>
               <p>
                 Optional offline AI models are not included in the app. If you
@@ -249,6 +282,7 @@
                 <li>We do not sell or rent personal information.</li>
                 <li>We do not show third-party ads or use remarketing services.</li>
                 <li>We do not use Google Analytics, Firebase Analytics, or another developer-operated behavioral analytics dashboard in Lumen.</li>
+                <li>If you opt in, Firebase Crashlytics receives the limited crash and diagnostic information described above solely for app reliability and troubleshooting.</li>
                 <li>Google ML Kit independently receives the limited SDK diagnostics and utilization metrics described above.</li>
                 <li>We do not disclose local app content to third parties, except when you deliberately export or share it using another app or operating-system action.</li>
               </ul>
@@ -268,6 +302,7 @@
                 <li>Delete individual history items or clear supported histories inside Lumen.</li>
                 <li>Delete offline AI chats individually or all at once.</li>
                 <li>Remove individual language or AI models, or clear downloaded model storage in Settings.</li>
+                <li>Choose whether to share crash diagnostics. Collection is off by default and can be disabled again in Settings.</li>
                 <li>Choose whether to download any optional model. The app ships without an offline generative AI model.</li>
                 <li>Delete Lumen to remove its application storage, subject to operating-system behavior and any copies you exported elsewhere.</li>
               </ul>
@@ -376,7 +411,7 @@
             </div>
             <div class="summary-item">
               <strong>الشبكة عند الحاجة فقط</strong>
-              <span>تنزيل النماذج وتحديثات وتشخيصات الحزم وخدمات App Store والصفحات القانونية.</span>
+              <span>تنزيل النماذج وتحديثات الحزم وتشخيصات الأعطال الاختيارية وخدمات App Store والصفحات القانونية.</span>
             </div>
           </div>
         </section>
@@ -467,6 +502,10 @@
                     <th>التفضيلات</th>
                     <td>تُخزن محلياً لغة الواجهة والمظهر وحجم النص وسرعة النطق والاهتزاز وترتيب الصفحة والأيقونة المختارة وحالة النماذج وإكمال الشرح.</td>
                   </tr>
+                  <tr>
+                    <th>تشخيصات الأعطال الاختيارية</th>
+                    <td>يكون إرسال تقارير الأعطال متوقفاً افتراضياً. إذا وافقت عليه صراحةً من الإعدادات، فقد يستلم Firebase Crashlytics تتبع العطل وإصدار التطبيق ورقم البناء وطراز الجهاز وإصدار النظام وأحداث التشخيص ومعرفات التثبيت أو الجلسة اللازمة لتجميع الأعطال والتحقيق فيها.</td>
+                  </tr>
                 </tbody>
               </table>
               <p class="notice">لا يستخدم لومن الكاميرا أو الميكروفون أو مكتبة الصور في الخلفية للإعلانات أو التتبع.</p>
@@ -502,6 +541,32 @@
               </p>
               <p>
                 راجع <a href="https://developers.google.com/ml-kit/terms">شروط وخصوصية ML Kit</a>
+                و<a href="https://policies.google.com/privacy?hl=ar">سياسة خصوصية Google</a>.
+              </p>
+
+              <h3>Firebase Crashlytics (اختياري)</h3>
+              <p>
+                يتضمن لومن Firebase Crashlytics لمساعدة المطور على اكتشاف
+                الأعطال والأخطاء البرمجية الجسيمة. يكون الجمع متوقفاً
+                افتراضياً ولا يبدأ إلا إذا وافقت صراحةً على تشخيصات الأعطال
+                من إعدادات لومن. قد تتضمن التقارير تتبع العطل وإصدار التطبيق
+                ورقم البناء وطراز الجهاز وإصدار نظام التشغيل وأحداث التشخيص
+                ومعرفات على مستوى التثبيت أو الجلسة تستخدمها Firebase لتجميع
+                الأعطال المرتبطة. قد تعالج Google هذه التقارير نيابةً عن
+                المطور وقد ترسل تنبيهاً بالبريد الإلكتروني إلى المطور.
+              </p>
+              <p>
+                لا يرفق لومن عمداً صورك أو إطارات الكاميرا أو النصوص المقروءة
+                أو الكتابة اليدوية أو التراجم أو طلبات وردود الذكاء
+                الاصطناعي أو سجل المحادثات أو بيانات التواصل بتقارير
+                Crashlytics. يمكنك إيقاف التشخيصات في أي وقت. عند إيقافها
+                يطلب لومن من Crashlytics حذف التقارير التي لم تُرسل بعد؛ أما
+                التقارير التي أُرسلت بالفعل فتخضع لممارسات الاحتفاظ والحذف
+                لدى Google.
+              </p>
+              <p>
+                لا يُستخدم Crashlytics للإعلانات أو التحليلات السلوكية. راجع
+                <a href="https://firebase.google.com/support/privacy">خصوصية وأمان Firebase</a>
                 و<a href="https://policies.google.com/privacy?hl=ar">سياسة خصوصية Google</a>.
               </p>
 
@@ -541,6 +606,7 @@
                 <li>لا نبيع أو نؤجر المعلومات الشخصية.</li>
                 <li>لا نعرض إعلانات خارجية ولا نستخدم إعادة التسويق.</li>
                 <li>لا نستخدم Google Analytics أو Firebase Analytics أو لوحة تحليلات سلوكية يديرها المطور داخل لومن.</li>
+                <li>إذا وافقت، يستلم Firebase Crashlytics معلومات الأعطال والتشخيص المحدودة الموضحة أعلاه لغرض موثوقية التطبيق وحل المشكلات فقط.</li>
                 <li>تستلم Google ML Kit بشكل مستقل تشخيصات واستخدامات الحزمة المحدودة الموضحة أعلاه.</li>
                 <li>لا نفصح عن محتوى التطبيق المحلي إلا عندما تختار تصديره أو مشاركته باستخدام تطبيق آخر أو إجراء من النظام.</li>
               </ul>
@@ -559,6 +625,7 @@
                 <li>حذف عناصر السجل أو مسح السجلات المدعومة داخل لومن.</li>
                 <li>حذف محادثات الذكاء الاصطناعي منفردة أو جميعها.</li>
                 <li>إزالة نموذج لغة أو ذكاء اصطناعي أو مسح مساحة النماذج من الإعدادات.</li>
+                <li>اختيار مشاركة تشخيصات الأعطال من عدمها؛ يكون الجمع متوقفاً افتراضياً ويمكن إيقافه مجدداً من الإعدادات.</li>
                 <li>اختيار تنزيل أي نموذج اختياري؛ لا يأتي التطبيق بنموذج ذكاء اصطناعي توليدي مثبت.</li>
                 <li>حذف لومن لإزالة بيانات التطبيق، مع مراعاة سلوك النظام والنسخ التي صدّرتها.</li>
               </ul>
