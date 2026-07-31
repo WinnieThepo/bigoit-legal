@@ -21,6 +21,7 @@
         <div class="header-actions">
           <a class="nav-link" href="../terms/">Terms</a>
           <a class="nav-link" href="../accessibility/">Accessibility</a>
+          <a class="nav-link" href="../ai-transparency/">AI Transparency</a>
           <button class="language-switch" type="button" data-language-switch>العربية</button>
         </div>
       </div>
@@ -77,7 +78,7 @@
           <div class="legal-copy">
             <section id="scope-en">
               <h2>1. Scope and who we are</h2>
-              <p>This Privacy Policy applies to the Lumen iOS application and to these legal pages, which are hosted on GitHub Pages. “Lumen”, “we”, “us” and “our” refer to the Lumen app developer, based in the United Arab Emirates.</p>
+              <p>This Privacy Policy applies to the Lumen iOS application and to these legal pages, which are hosted on GitHub Pages. “Lumen”, “we”, “us” and “our” refer to Mohammed Alblooki, the Lumen app developer and data controller, based in the United Arab Emirates.</p>
               <p>Lumen is an offline AI assistant. It downloads an open-weights language model to your device and runs it locally, so that chatting, dictation and asking about a photo all happen on the device.</p>
               <p>For any privacy question, contact <a href="mailto:m.alajmani_12@icloud.com">m.alajmani_12@icloud.com</a>.</p>
             </section>
@@ -135,23 +136,26 @@
                   <thead><tr><th>What</th><th>Where it goes</th><th>Why</th><th>Your control</th></tr></thead>
                   <tbody>
                   <tr><td>Model download</td><td>Hugging Face, operated by Hugging Face, Inc.</td><td>To fetch the model weights the first time you choose a model. The request carries no prompt, no chat content and no identifier we attach.</td><td>Happens only when you tap Download. Once the file is on your device, Lumen never contacts it again and works in Airplane Mode.</td></tr>
-                  <tr><td>Crash diagnostics</td><td>Firebase Crashlytics, operated by Google LLC</td><td>Technical crash reports — the stack trace, iOS version, device model and a random install identifier — so that crashes can be found and fixed.</td><td><strong>On by default.</strong> Turn it off under Settings › Diagnostics › Share crash reports. No prompt, answer, photo or transcript is ever included.</td></tr>
+                  <tr><td>Crash diagnostics</td><td>Firebase Crashlytics, operated by Google LLC</td><td>Technical crash reports — stack traces, timestamps, app and iOS versions, device model and architecture, memory or disk information, and random installation and session identifiers — so that crashes can be found and fixed.</td><td><strong>Off by default.</strong> You can opt in under Settings › Diagnostics › Share crash reports, and turn it off there at any time. No prompt, answer, photo or transcript is ever included.</td></tr>
                   </tbody>
                 </table>
               </div>
-              <p>Lumen makes no other network requests. There is no analytics SDK, no advertising SDK, no tracking pixel and no attribution framework.</p>
+              <p>The Lumen app makes no other network requests. There is no analytics SDK, no advertising SDK, no tracking pixel and no attribution framework.</p>
+              <p>These legal pages are hosted by GitHub Pages. When you visit them, GitHub may process standard web-request information such as your IP address, browser and request time under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. The pages store only your English/Arabic choice in your browser’s local storage; we do not receive that preference and use no advertising or analytics cookies.</p>
             </section>
 
             <section id="storage-en">
               <h2>6. Storage and retention</h2>
               <p>On-device data stays until you delete it or remove the app. Model files can be deleted individually from Manage models to reclaim space.</p>
-              <p>Crash reports, if you leave them on, are retained by Crashlytics for up to 90 days.</p>
+              <p>Crashlytics keeps crash stack traces and associated identifiers for 90 days before starting removal from live and backup systems. Turning reporting off stops future reports after the next app launch; reports already sent follow that retention period.</p>
+              <p>Support emails are kept only as long as reasonably needed to answer you, resolve the issue and maintain necessary records. GitHub controls retention of its hosting logs under its own privacy statement.</p>
             </section>
 
             <section id="sharing-en">
               <h2>7. Sharing and selling</h2>
               <p>We do not sell personal information, and we do not share it for cross-context behavioural advertising as that term is used in California law. We do not use your content to train any model — the models ship as fixed files and do not learn from your use.</p>
               <p>We would disclose information only where legally compelled, and the only information we hold that could be disclosed is crash diagnostics and any support email you chose to send.</p>
+              <p>Hugging Face, Google and GitHub are based in the United States and may process technical request or diagnostic information there or in other countries where they operate. Those providers are responsible for the safeguards described in their privacy terms. No prompt, answer, dictation audio, transcript or attached photo is transferred to them.</p>
             </section>
 
             <section id="children-en">
@@ -169,8 +173,8 @@
             <section id="rights-en">
               <h2>10. Your privacy rights</h2>
               <p>Depending on where you live — including under the EU and UK GDPR, the California Consumer Privacy Act, and the UAE Personal Data Protection Law — you have rights to access, correct, delete and port your personal data, and to object to or restrict its processing.</p>
-              <p>For Lumen these rights are satisfied on the device itself: the data is in your possession, you can read it in the app, edit or delete any of it, and removing the app erases it. For the one category we may receive — crash diagnostics — write to us and we will delete the reports tied to your install identifier.</p>
-              <p>Our lawful basis for processing crash diagnostics is our legitimate interest in keeping the app working. You can withdraw it at any time with the switch in Settings. We do not discriminate against anyone for exercising a privacy right.</p>
+              <p>For Lumen these rights are satisfied on the device itself: the data is in your possession, you can read it in the app, edit or delete any of it, and removing the app erases it. Crashlytics uses random installation identifiers and Lumen has no account that links an identifier to your identity. We will honour any request we can verify, but we may be unable to locate a particular crash report from an email address alone; reports are otherwise removed under the retention period above.</p>
+              <p>Crash reporting is based on your consent: it is off by default and begins only if you turn it on. You can withdraw consent at any time with the switch in Settings. Model downloads are made only at your request. Our legitimate interests in securing and operating these legal pages and answering support requests are the basis for related hosting logs and correspondence, subject to your right to object. We do not discriminate against anyone for exercising a privacy right.</p>
             </section>
 
             <section id="changes-en">
@@ -237,7 +241,7 @@
           <div class="legal-copy">
             <section id="scope-ar">
               <h2>١. النطاق ومن نحن</h2>
-              <p>تنطبق سياسة الخصوصية هذه على تطبيق لومن لنظام iOS وعلى هذه الصفحات القانونية المستضافة عبر GitHub Pages. تشير كلمات «لومن» و«نحن» إلى مطوّر التطبيق ومقرّه الإمارات العربية المتحدة.</p>
+              <p>تنطبق سياسة الخصوصية هذه على تطبيق لومن لنظام iOS وعلى هذه الصفحات القانونية المستضافة عبر GitHub Pages. تشير كلمات «لومن» و«نحن» إلى محمد البلوشي، مطوّر تطبيق لومن ومراقب البيانات، ومقرّه الإمارات العربية المتحدة.</p>
               <p>لومن مساعد ذكاء اصطناعي يعمل دون اتصال. ينزّل نموذجًا لغويًا مفتوح الأوزان إلى جهازك ويشغّله محليًا، فتتم المحادثة والإملاء والسؤال عن الصور كلها على الجهاز.</p>
               <p>لأي استفسار يتعلق بالخصوصية، راسلنا على <a href="mailto:m.alajmani_12@icloud.com">m.alajmani_12@icloud.com</a>.</p>
             </section>
@@ -295,23 +299,26 @@
                   <thead><tr><th>ماذا</th><th>إلى أين</th><th>لماذا</th><th>ما الذي تتحكم به</th></tr></thead>
                   <tbody>
                   <tr><td>تنزيل النموذج</td><td>Hugging Face، وتديرها شركة Hugging Face, Inc.</td><td>لجلب أوزان النموذج عند اختيارك نموذجًا لأول مرة. لا يحمل الطلب أي سؤال أو محتوى محادثة أو معرّف نضيفه.</td><td>لا يحدث إلا عند ضغطك «تنزيل». وبعد وصول الملف إلى جهازك لا يتصل لومن به مجددًا ويعمل في وضع الطيران.</td></tr>
-                  <tr><td>تقارير الأعطال</td><td>Firebase Crashlytics، وتديرها شركة Google LLC</td><td>تقارير تقنية عن الأعطال — أثر التنفيذ وإصدار iOS وطراز الجهاز ومعرّف تثبيت عشوائي — لاكتشاف الأعطال وإصلاحها.</td><td><strong>مفعّلة افتراضيًا.</strong> يمكن إيقافها من الإعدادات ← التشخيص ← مشاركة تقارير الأعطال. ولا تتضمن أي سؤال أو إجابة أو صورة أو نص إملاء.</td></tr>
+                  <tr><td>تقارير الأعطال</td><td>Firebase Crashlytics، وتديرها شركة Google LLC</td><td>تقارير تقنية عن الأعطال — آثار التنفيذ والتوقيت وإصدار التطبيق وiOS وطراز الجهاز ومعماريته ومعلومات الذاكرة أو التخزين ومعرّفات عشوائية للتثبيت والجلسة — لاكتشاف الأعطال وإصلاحها.</td><td><strong>متوقفة افتراضيًا.</strong> يمكنك الاشتراك من الإعدادات ← التشخيص ← مشاركة تقارير الأعطال، وإيقافها من الموضع نفسه في أي وقت. ولا تتضمن أي سؤال أو إجابة أو صورة أو نص إملاء.</td></tr>
                   </tbody>
                 </table>
               </div>
-              <p>لا يجري لومن أي اتصال شبكي آخر. لا توجد حزمة تحليلات ولا حزمة إعلانات ولا بكسل تتبّع ولا إطار عمل لإسناد التثبيت.</p>
+              <p>لا يجري تطبيق لومن أي اتصال شبكي آخر. لا توجد حزمة تحليلات ولا حزمة إعلانات ولا بكسل تتبّع ولا إطار عمل لإسناد التثبيت.</p>
+              <p>تستضيف GitHub Pages هذه الصفحات القانونية. وعند زيارتها قد تعالج GitHub معلومات طلب الويب المعتادة مثل عنوان IP والمتصفح ووقت الطلب وفق <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">بيان الخصوصية العام لـGitHub</a>. ولا تحفظ الصفحات في التخزين المحلي لمتصفحك سوى اختيار العربية أو الإنجليزية؛ ولا يصلنا هذا الاختيار ولا نستخدم ملفات تعريف ارتباط للإعلانات أو التحليلات.</p>
             </section>
 
             <section id="storage-ar">
               <h2>٦. التخزين ومدة الاحتفاظ</h2>
               <p>تبقى البيانات على جهازك حتى تحذفها أو تحذف التطبيق. ويمكن حذف ملفات النماذج فرادى من «إدارة النماذج» لاستعادة المساحة.</p>
-              <p>أما تقارير الأعطال، إن أبقيتها مفعّلة، فتحتفظ بها Crashlytics مدة تصل إلى ٩٠ يومًا.</p>
+              <p>تحتفظ Crashlytics بآثار الأعطال والمعرّفات المرتبطة بها لمدة ٩٠ يومًا قبل بدء إزالتها من الأنظمة النشطة والنسخ الاحتياطية. ويوقف تعطيل التقارير الإرسال مستقبلًا بعد تشغيل التطبيق مجددًا، أما التقارير المرسلة سابقًا فتخضع لمدة الاحتفاظ هذه.</p>
+              <p>نحتفظ برسائل الدعم فقط للمدة المعقولة اللازمة للرد عليك وحل المشكلة والاحتفاظ بالسجلات الضرورية. وتتحكم GitHub في مدة الاحتفاظ بسجلات الاستضافة وفق بيان خصوصيتها.</p>
             </section>
 
             <section id="sharing-ar">
               <h2>٧. المشاركة والبيع</h2>
               <p>نحن لا نبيع المعلومات الشخصية ولا نشاركها لأغراض الإعلانات السلوكية عبر السياقات بالمعنى الوارد في قانون كاليفورنيا. ولا نستخدم محتواك لتدريب أي نموذج — فالنماذج تُشحن كملفات ثابتة ولا تتعلّم من استخدامك.</p>
               <p>لن نفصح عن أي معلومات إلا بإلزام قانوني، والمعلومات الوحيدة لدينا التي يمكن الإفصاح عنها هي تقارير الأعطال وأي رسالة دعم اخترت إرسالها.</p>
+              <p>تقع Hugging Face وGoogle وGitHub في الولايات المتحدة، وقد تعالج معلومات الطلبات التقنية أو التشخيصات هناك أو في دول أخرى تعمل فيها. وتتحمل هذه الجهات مسؤولية الضمانات الموضحة في شروط خصوصيتها. ولا يُنقل إليها أي سؤال أو إجابة أو تسجيل إملاء أو نص مستخرج أو صورة مرفقة.</p>
             </section>
 
             <section id="children-ar">
@@ -329,8 +336,8 @@
             <section id="rights-ar">
               <h2>١٠. حقوقك في الخصوصية</h2>
               <p>بحسب مكان إقامتك — بما في ذلك اللائحة العامة لحماية البيانات في الاتحاد الأوروبي والمملكة المتحدة، وقانون خصوصية المستهلك في كاليفورنيا، وقانون حماية البيانات الشخصية في الإمارات — لك حقوق في الاطلاع على بياناتك وتصحيحها وحذفها ونقلها، وفي الاعتراض على معالجتها أو تقييدها.</p>
-              <p>في حالة لومن تتحقق هذه الحقوق على الجهاز نفسه: البيانات في حوزتك، وتستطيع الاطلاع عليها داخل التطبيق وتعديل أي منها أو حذفه، وحذف التطبيق يمحوها. أما الفئة الوحيدة التي قد تصلنا — تقارير الأعطال — فراسلنا وسنحذف التقارير المرتبطة بمعرّف التثبيت الخاص بك.</p>
-              <p>أساسنا القانوني لمعالجة تقارير الأعطال هو مصلحتنا المشروعة في إبقاء التطبيق يعمل، ويمكنك سحبه في أي وقت من مفتاح الإعدادات. ولا نميّز ضد أي شخص لممارسته حقًا من حقوق الخصوصية.</p>
+              <p>في حالة لومن تتحقق هذه الحقوق على الجهاز نفسه: البيانات في حوزتك، وتستطيع الاطلاع عليها داخل التطبيق وتعديل أي منها أو حذفه، وحذف التطبيق يمحوها. تستخدم Crashlytics معرّفات تثبيت عشوائية، ولا يملك لومن حسابًا يربط المعرّف بهويتك. سنستجيب لأي طلب يمكننا التحقق منه، لكن قد يتعذر تحديد تقرير عطل بعينه من عنوان البريد الإلكتروني وحده؛ وتُحذف التقارير وفق مدة الاحتفاظ المذكورة أعلاه.</p>
+              <p>تعتمد تقارير الأعطال على موافقتك: فهي متوقفة افتراضيًا ولا تبدأ إلا إذا فعّلتها. ويمكنك سحب موافقتك في أي وقت من مفتاح الإعدادات. ولا يبدأ تنزيل النموذج إلا بطلبك. وتستند سجلات استضافة هذه الصفحات ومراسلات الدعم إلى مصلحتنا المشروعة في تأمين الصفحات وتشغيلها والرد على طلبات الدعم، مع احتفاظك بحق الاعتراض. ولا نميّز ضد أي شخص لممارسته حقًا من حقوق الخصوصية.</p>
             </section>
 
             <section id="changes-ar">
@@ -356,6 +363,7 @@
           <a href="../privacy/">Privacy</a>
           <a href="../terms/">Terms</a>
           <a href="../accessibility/">Accessibility</a>
+          <a href="../ai-transparency/">AI Transparency</a>
         </div>
       </div>
     </footer>
