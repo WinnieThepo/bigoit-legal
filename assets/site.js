@@ -1,5 +1,5 @@
 (() => {
-  const stored = window.localStorage.getItem("lumen-legal-language");
+  const stored = window.localStorage.getItem("bigoit-legal-language");
   const browserLanguage = navigator.language.toLowerCase().startsWith("ar")
     ? "ar"
     : "en";
@@ -10,7 +10,7 @@
     document.body.dataset.lang = language;
     document.documentElement.lang = language;
     document.documentElement.dir = isArabic ? "rtl" : "ltr";
-    window.localStorage.setItem("lumen-legal-language", language);
+    window.localStorage.setItem("bigoit-legal-language", language);
 
     document.querySelectorAll("[data-language-switch]").forEach((button) => {
       button.textContent = isArabic ? "English" : "العربية";
