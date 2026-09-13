@@ -573,7 +573,31 @@ body[data-lang="ar"] [data-language-panel="ar"] {
 
 /* Keep the four-column network disclosure readable at every viewport size. */
 .network-table {
-  overflow-x: auto;
+  overflow-x: scroll;
+  scrollbar-width: auto;
+  scrollbar-color: var(--violet) var(--surface);
+}
+
+.network-table::-webkit-scrollbar {
+  height: 14px;
+}
+
+.network-table::-webkit-scrollbar-track {
+  background: var(--surface);
+  border-radius: 7px;
+}
+
+.network-table::-webkit-scrollbar-thumb {
+  background: var(--violet);
+  border: 3px solid var(--surface);
+  border-radius: 7px;
+}
+
+.table-scroll-hint {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  font-size: 0.9rem;
 }
 
 .network-table:focus-visible {
