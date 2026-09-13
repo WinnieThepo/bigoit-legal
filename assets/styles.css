@@ -571,6 +571,44 @@ body[data-lang="ar"] [data-language-panel="ar"] {
   }
 }
 
+/* Keep the four-column network disclosure readable at every viewport size. */
+.network-table {
+  overflow-x: auto;
+}
+
+.network-table:focus-visible {
+  outline: 2px solid var(--violet);
+  outline-offset: 4px;
+}
+
+.network-table table {
+  inline-size: 100%;
+  min-inline-size: 850px;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.network-table tbody {
+  display: table-row-group;
+}
+
+.network-table tr {
+  display: table-row;
+}
+
+.network-table th,
+.network-table td {
+  display: table-cell;
+  inline-size: auto;
+  padding: 14px 16px;
+  overflow-wrap: anywhere;
+}
+
+.network-table th:nth-child(1) { inline-size: 18%; }
+.network-table th:nth-child(2) { inline-size: 24%; }
+.network-table th:nth-child(3) { inline-size: 29%; }
+.network-table th:nth-child(4) { inline-size: 29%; }
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
